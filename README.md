@@ -1,77 +1,66 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Jardel Belisário — Software Developer · Full Stack" />
+  <img src="assets/hero.svg" width="100%" alt="Jardel Belisário — Desenvolvedor de Software Full Stack, 10 anos de experiência" />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-182334?style=for-the-badge&logo=linkedin&logoColor=8DB8EF)](https://www.linkedin.com/in/jardel-belisario)
-  [![Email](https://img.shields.io/badge/Contact-182334?style=for-the-badge&logo=gmail&logoColor=8DB8EF)](mailto:comput.jardel2@gmail.com)
-  [![Repositories](https://img.shields.io/badge/Repositories-182334?style=for-the-badge&logo=github&logoColor=8DB8EF)](https://github.com/jardelbelisario84?tab=repositories)
+[![Repositórios](https://img.shields.io/badge/Ver_repositórios-FF8B32?style=for-the-badge&logo=github&logoColor=black)](https://github.com/jardelbelisario84?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-211916?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jardel-belisario)
+[![Contato](https://img.shields.io/badge/Contato-211916?style=for-the-badge&logo=gmail&logoColor=FF8B32)](mailto:comput.jardel2@gmail.com)
+
 </div>
 
-<table width="100%"><tr><td align="center" width="33%"><h2>10 anos</h2>Experiência profissional</td><td align="center" width="33%"><h2>~13</h2>Produtos corporativos</td><td align="center" width="33%"><h2>2016</h2>Ciência da Computação</td></tr></table>
+## Sobre mim
 
-## About me
+Sou Desenvolvedor de Software, bacharel em Ciência da Computação, com 10 anos de experiência no desenvolvimento de soluções tecnológicas, atuando em projetos de diferentes portes e complexidades.
 
-Sou Desenvolvedor de Software, bacharel em Ciência da Computação, com 10 anos de experiência no desenvolvimento de soluções tecnológicas. Minha trajetória abrange Frontend e Backend, construção de aplicações web, APIs e sistemas corporativos de diferentes portes e complexidades.
+Ao longo da minha trajetória, construí uma experiência sólida em desenvolvimento Full Stack, com atuação em Frontend e Backend, participando da construção, evolução e manutenção de aplicações web, APIs e sistemas corporativos.
 
-Atuo no desenvolvimento e evolução de aproximadamente 13 produtos digitais em ambiente corporativo de grande porte, com foco em integração entre serviços, componentes reutilizáveis, performance e manutenção evolutiva.
+Atualmente, atuo no desenvolvimento e evolução de aproximadamente 13 produtos digitais em um ambiente corporativo de grande porte, trabalhando com aplicações complexas, integração entre serviços, componentes reutilizáveis, otimização de performance e manutenção de sistemas.
 
-Integro ferramentas de Inteligência Artificial ao fluxo de desenvolvimento, mantendo a revisão técnica como parte essencial do processo.
+## Tech Stack
 
-📍 Imperatriz, Maranhão — Brasil
-
-## Technical expertise
-
-<table width="100%">
-<tr><td width="50%" valign="top"><sub>01 / FRONTEND</sub><h3>Frontend Development</h3><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind&perline=5" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS"/><p>React · Next.js · TypeScript · JavaScript · Tailwind CSS</p></td><td width="50%" valign="top"><sub>02 / BACKEND</sub><h3>Backend Development</h3><img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,laravel&perline=5" alt="Node.js, NestJS, PHP, Laravel"/><p>Node.js · NestJS · PHP · Laravel · APIs REST</p></td></tr>
-<tr><td valign="top"><sub>03 / DATA</sub><h3>Data & Integration</h3><img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL"/><p>PostgreSQL · MySQL · SQL · Integração de sistemas</p></td><td valign="top"><sub>04 / DELIVERY</sub><h3>Quality & DevOps</h3><img src="https://skillicons.dev/icons?i=git,docker,jest,azure&perline=5" alt="Git, Docker, Jest, Azure"/><p>Git · Docker · Jest · Testing Library · CI/CD · Azure DevOps</p></td></tr>
+<table>
+<tr><td width="50%" valign="top">
+<h3>Frontend</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS" />
+<p>React · Next.js · TypeScript · JavaScript · Tailwind CSS</p>
+</td><td width="50%" valign="top">
+<h3>Backend</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,laravel" alt="Node.js, NestJS, PHP, Laravel" />
+<p>Node.js · NestJS · PHP · Laravel · APIs REST</p>
+</td></tr>
+<tr><td valign="top">
+<h3>Dados e Integrações</h3>
+<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" />
+<p>PostgreSQL · MySQL · SQL · Integração de sistemas</p>
+</td><td valign="top">
+<h3>Qualidade e DevOps</h3>
+<img src="https://skillicons.dev/icons?i=git,docker,jest,azure" alt="Git, Docker, Jest, Azure" />
+<p>Git · Docker · Jest · Testing Library · CI/CD · Azure DevOps</p>
+</td></tr>
 </table>
 
-## Engineering mindset
+## Engenharia de Software
 
-| Software Engineering | Corporate Applications |
-| --- | --- |
-| Clean Code e SOLID | Dashboards e interfaces complexas |
-| Modularização e refatoração | Integração de APIs e serviços |
-| Testes automatizados | Componentes reutilizáveis |
-| Manutenção evolutiva | Performance e entrega contínua |
+<table><tr><td width="33%" valign="top"><h3>Engenharia</h3>Clean Code, SOLID, modularização, refatoração, componentes reutilizáveis e performance.</td><td width="34%" valign="top"><h3>IA no desenvolvimento</h3>Análise, implementação, testes e refatoração com ferramentas de IA e revisão técnica humana.</td><td width="33%" valign="top"><h3>Entrega e qualidade</h3>Testes automatizados, CI/CD, Docker, Azure DevOps, equipes multidisciplinares e metodologias ágeis.</td></tr></table>
 
-## AI-assisted development
+Tenho acompanhado a evolução da Inteligência Artificial aplicada à engenharia de software, utilizando ferramentas e fluxos de desenvolvimento assistidos por IA para apoiar implementação, análise de código, testes, refatoração e produtividade, mantendo a revisão técnica como parte essencial do processo.
 
-**Human expertise + AI**
+Meu foco profissional está no desenvolvimento de software e na engenharia de soluções, especialmente em atividades técnicas relacionadas a Frontend, Backend, integração de sistemas e evolução de aplicações.
 
-Utilizo IA como ferramenta de apoio à engenharia de software em análise de requisitos, implementação, análise de código, testes, refatoração, documentação e automação de fluxos.
+## Formação e treinamentos
 
-<div align="center">
+**Bacharelado em Ciência da Computação** — Instituto Federal do Maranhão (IFMA), 2016.
 
-`Analyze` → `Implement` → `Validate` → `Review`
+**Inteligência Artificial para Desenvolvedores** — Rodrigo Branas e Pedro Nauck.
 
-</div>
-
-A responsabilidade técnica e a revisão humana permanecem essenciais em todas as etapas.
-
-## Professional experience
-
-**Desenvolvimento corporativo** — Evolução de aplicações web, dashboards, integração de sistemas, componentes reutilizáveis e manutenção de produtos digitais em equipes multidisciplinares e metodologias ágeis.
-
-**Full Stack** — Construção de soluções completas, envolvendo interfaces web, APIs REST, regras de negócio e bancos de dados relacionais.
-
-## Education & Training
-
-- **Bacharelado em Ciência da Computação** — Instituto Federal do Maranhão (IFMA), 2016.
-- **Inteligência Artificial para Desenvolvedores** — Rodrigo Branas e Pedro Nauck.
-
-## GitHub activity
+## GitHub Stats
 
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jardelbelisario84&amp;bg_color=0d1117&amp;color=8db8ef&amp;line=75a7ef&amp;point=ffffff&amp;area=true&amp;hide_border=true" alt="Gráfico de contribuições públicas"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jardelbelisario84&amp;show_icons=true&amp;bg_color=15110f&amp;title_color=ff8b32&amp;text_color=e8ded6&amp;icon_color=ff8b32&amp;border_color=69412c" alt="Estatísticas do GitHub" />
+<img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jardelbelisario84&amp;layout=compact&amp;bg_color=15110f&amp;title_color=ff8b32&amp;text_color=e8ded6&amp;border_color=69412c" alt="Linguagens dos repositórios públicos" />
 </div>
 
-> Parte da minha atuação profissional ocorre em repositórios corporativos privados e no Azure DevOps. As contribuições públicas não representam toda a minha experiência.
+> As contribuições públicas representam apenas parte da minha experiência, pois grande parte da atuação profissional ocorre em ambientes corporativos privados e no Azure DevOps.
 
-## Languages
+## Idiomas
 
 Português — Nativo · Inglês — Técnico
-
----
-<div align="center">
-<sub>Jardel Belisário · Software Developer · Continuous learning</sub>
-</div>
