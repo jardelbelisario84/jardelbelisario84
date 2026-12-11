@@ -1,17 +1,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=220&section=header&text=Jardel%20Belisário&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Front-End%20%26%20Full%20Stack&descSize=18&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=220&section=header&text=Jardel%20Belisário&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20Software%20Engineering&descSize=16&descAlignY=58"/>
 
-<a href="https://github.com/jardelbelisario84">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;10%2B+Years+of+Experience;React+%7C+Next.js+%7C+TypeScript;Front-End+%26+Full+Stack+Development;AI-Assisted+Software+Development" alt="Typing SVG" />
-</a>
-
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Developer;10+Years+of+Experience;Frontend+%26+Backend+Development;Software+Engineering;AI-Assisted+Software+Development)](https://github.com/jardelbelisario84)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jardel-belisario)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jardelbelisario84)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:comput.jardel2@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jardelbelisario84)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=jardelbelisario84&color=2563eb&style=flat-square&label=Profile+Views)
 
@@ -19,220 +15,183 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim | About me
 
-Sou Desenvolvedor de Software, bacharel em Ciência da Computação pelo Instituto Federal do Maranhão (IFMA), com mais de 10 anos de experiência em desenvolvimento web.
+Sou Desenvolvedor de Software, bacharel em Ciência da Computação, com 10 anos de experiência no desenvolvimento de soluções tecnológicas, atuando em projetos de diferentes portes e complexidades.
 
-Minha trajetória profissional inclui 6 anos de atuação como Desenvolvedor Full Stack e 4 anos com foco especializado em Front-End, participando de projetos corporativos de médio e grande porte.
+Ao longo da minha trajetória, construí uma experiência sólida em desenvolvimento Full Stack, com atuação em Frontend e Backend, participando da construção, evolução e manutenção de aplicações web, APIs e sistemas corporativos.
 
-Possuo experiência no desenvolvimento de aplicações web, dashboards, interfaces complexas, integração de sistemas e APIs REST, com foco em qualidade de código, performance, usabilidade e manutenção de longo prazo.
+Atualmente, atuo no desenvolvimento e evolução de aproximadamente 13 produtos digitais em um ambiente corporativo de grande porte, trabalhando com aplicações complexas, integração entre serviços, componentes reutilizáveis, otimização de performance e manutenção de sistemas.
 
-Também utilizo Inteligência Artificial integrada ao fluxo de desenvolvimento de software, buscando aumentar a produtividade e a qualidade das entregas.
+Também utilizo ferramentas e fluxos de desenvolvimento assistidos por Inteligência Artificial, apoiando atividades de implementação, análise de código, testes e refatoração, mantendo a revisão técnica como parte essencial do processo.
 
 - 🎓 Bacharel em Ciência da Computação — IFMA
-- 💻 Desenvolvedor de Software desde 2016
-- 🚀 Especialização em React, Next.js e TypeScript
+- 💻 10 anos de experiência em desenvolvimento de software
+- 🚀 Desenvolvimento Frontend e Backend
 - 🏢 Experiência em aplicações corporativas
 - 🤖 Desenvolvimento de software assistido por IA
 - 📍 Imperatriz, Maranhão — Brasil
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tech Stack
 
-### Front-End
+### Frontend
 
-<div align="left">
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&perline=10" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux,vue,angular&perline=10" />
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-</div>
+### Backend
 
-### Back-End
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,php,laravel&perline=10" />
 
-<div align="left">
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-2563EB?style=flat-square)
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel&perline=10" />
+### Databases & Integrations
 
-</div>
+<img src="https://skillicons.dev/icons?i=postgres,mysql&perline=10" />
 
-### Mobile
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![System Integration](https://img.shields.io/badge/System_Integration-2563EB?style=flat-square)
 
-<div align="left">
+### Testing & DevOps
 
-<img src="https://skillicons.dev/icons?i=flutter,react&perline=10" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,jest,azure&perline=10" />
 
-![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-
-</div>
-
-### Banco de dados
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&perline=10" />
-
-</div>
-
-### DevOps e ferramentas
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,azure,linux,vscode,postman&perline=10" />
-
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2563EB?style=flat-square&logo=githubactions&logoColor=white)
-
-</div>
-
-### Testes e qualidade de código
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=jest&perline=10" />
-
-![Clean Code](https://img.shields.io/badge/Clean_Code-238636?style=flat-square)
-![SOLID](https://img.shields.io/badge/SOLID-2563EB?style=flat-square)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square)
-
-</div>
-
-### Bibliotecas e interfaces de dados
-
-![AG Grid](https://img.shields.io/badge/AG_Grid-2196F3?style=flat-square)
-![AG Charts](https://img.shields.io/badge/AG_Charts-2196F3?style=flat-square)
-![Context API](https://img.shields.io/badge/Context_API-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2563EB?style=flat-square)
 
 ---
 
-## 💼 Experiência profissional
+## ⚙️ Software Engineering
 
-### Suzano S.A. — Desenvolvedor Front-End
+Minha atuação profissional é orientada à construção, evolução e manutenção de soluções de software, aplicando boas práticas de desenvolvimento.
 
-**Julho de 2024 – Atual | Remoto | Prestador de serviços (PJ)**
-
-- Desenvolvimento e manutenção de aplicações web corporativas.
-- Atuação em aproximadamente 13 produtos digitais.
-- Desenvolvimento de dashboards e interfaces complexas.
-- Integração com APIs REST e serviços internos.
-- Desenvolvimento de componentes reutilizáveis.
-- Refatoração e evolução de funcionalidades.
-- Colaboração com equipes de Produto, Design, Back-End e Dados.
-- Participação em equipes ágeis e ciclos contínuos de entrega.
-
-**Stack:** React, Next.js, TypeScript, AG Grid, Docker e Azure DevOps.
-
-### Suzano S.A. — Desenvolvedor Front-End
-
-**Agosto de 2021 – Janeiro de 2023**
-
-- Desenvolvimento de aplicações utilizando React e Next.js.
-- Evolução e manutenção de sistemas corporativos.
-- Integração com serviços Back-End.
-- Implementação de melhorias estruturais e novas funcionalidades.
-
-**Stack:** React, Next.js, JavaScript e APIs REST.
-
-### Desk Tecnologia — Desenvolvedor Full Stack
-
-**Janeiro de 2016 – Dezembro de 2021**
-
-- Desenvolvimento de aplicações web e APIs REST.
-- Implementação de regras de negócio.
-- Desenvolvimento de plataformas educacionais.
-- Modelagem e integração com bancos de dados relacionais.
-- Participação em todas as etapas do desenvolvimento de software.
-
-**Stack:** PHP, Laravel, Node.js, JavaScript, Vue.js, MySQL e PostgreSQL.
+| Competência | Área de atuação |
+|---|---|
+| Clean Code | Qualidade e legibilidade de código |
+| SOLID | Princípios de desenvolvimento de software |
+| Modularização | Organização e reutilização de código |
+| Refatoração | Evolução e melhoria de aplicações |
+| Performance | Otimização de aplicações web |
+| Componentização | Desenvolvimento de componentes reutilizáveis |
+| APIs REST | Comunicação e integração entre sistemas |
+| Testes automatizados | Qualidade e confiabilidade de software |
+| CI/CD | Integração e entrega contínua |
+| Metodologias ágeis | Desenvolvimento colaborativo e incremental |
 
 ---
 
-## 🚀 Principais projetos
+## 🤖 AI-Assisted Software Development
 
-### 🌐 Portal Celulose — Suzano
+Acompanho a evolução da Inteligência Artificial aplicada à engenharia de software, integrando ferramentas e fluxos assistidos por IA ao meu processo de desenvolvimento.
 
-Ecossistema de aplicações corporativas voltadas ao planejamento, gestão e análise de dados relacionados à operação de celulose.
-
-Atuação no desenvolvimento e evolução de aproximadamente 13 produtos digitais, envolvendo dashboards, tabelas de dados, indicadores, ferramentas de planejamento e integração com serviços corporativos.
-
-**Tecnologias:** React, Next.js, TypeScript, AG Grid, AG Charts, Docker e Azure DevOps.
-
-### 🌳 Sistema de Áreas Sinistradas
-
-Aplicação corporativa voltada à gestão e acompanhamento de áreas sinistradas.
-
-**Tecnologias:** React, Next.js e integração com APIs REST.
-
-### 🎓 Plataforma de Ensino a Distância — EAD
-
-Desenvolvimento de plataforma educacional para gerenciamento e disponibilização de conteúdos, com integração entre interfaces web e serviços Back-End.
-
-**Tecnologias:** Next.js, Vue.js, Strapi e APIs REST.
-
-### 📱 Aplicativo de Hanseníase
-
-Projeto de software voltado à área da saúde, integrando aplicação mobile, interface web e serviços Back-End.
-
-**Tecnologias:** Ionic, Laravel e Vue.js.
-
-### ❤️ Plataforma de Doação Local
-
-Projeto voltado à conexão entre pessoas e iniciativas de doação, com foco em organização de código e boas práticas de desenvolvimento.
-
-### 🤖 Chatbots e automações
-
-Desenvolvimento de fluxos conversacionais e soluções de automação utilizando ferramentas de integração e plataformas como Typebot.
-
-> Parte dos projetos profissionais está hospedada em ambientes corporativos privados e não possui código-fonte disponível publicamente.
-
----
-
-## 🤖 Inteligência Artificial no desenvolvimento
-
-Utilizo ferramentas de Inteligência Artificial como parte do meu fluxo de desenvolvimento de software, auxiliando em atividades como:
+### Áreas de aplicação
 
 - Análise e compreensão de requisitos.
-- Planejamento técnico de funcionalidades.
-- Desenvolvimento e refatoração de código.
+- Planejamento e implementação de funcionalidades.
+- Análise e revisão de código.
+- Refatoração e manutenção de aplicações.
+- Criação e manutenção de testes automatizados.
 - Investigação e resolução de problemas.
-- Criação de testes automatizados.
+- Automação de fluxos de desenvolvimento.
 - Documentação técnica.
 - Engenharia de prompts.
-- Revisão e melhoria da qualidade de código.
+- Produtividade no desenvolvimento de software.
 
-Busco integrar IA ao processo de engenharia de software, mantendo a responsabilidade técnica, a revisão humana e as boas práticas de desenvolvimento.
+![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
+![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-2563EB?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0D9488?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-475569?style=for-the-badge)
 
----
-
-## 🎓 Formação e treinamentos
-
-**Bacharelado em Ciência da Computação**
-
-Instituto Federal do Maranhão — IFMA  
-Conclusão: Outubro de 2016
-
-**Inteligência Artificial para Desenvolvedores**
-
-Treinamento com Rodrigo Branas e Pedro Nauck, voltado à aplicação prática de IA no desenvolvimento de software, automação e engenharia de prompts.
+> Inteligência Artificial como ferramenta de apoio à engenharia de software, mantendo a responsabilidade técnica e a revisão humana como partes essenciais do processo.
 
 ---
 
-## 📊 GitHub Statistics
+## 💼 Professional Experience
+
+### Desenvolvimento de Software Corporativo
+
+Experiência no desenvolvimento e evolução de aproximadamente 13 produtos digitais em um ambiente corporativo de grande porte.
+
+Principais áreas de atuação:
+
+- Desenvolvimento de aplicações web corporativas.
+- Dashboards e interfaces complexas.
+- Integração entre sistemas e serviços.
+- Desenvolvimento de componentes reutilizáveis.
+- Otimização de performance.
+- Manutenção e evolução de aplicações.
+- Testes automatizados.
+- Colaboração com equipes multidisciplinares.
+- Metodologias ágeis e entrega contínua.
+
+### Desenvolvimento Full Stack
+
+Experiência na construção de soluções completas, envolvendo interfaces web, serviços Backend, APIs REST, regras de negócio e bancos de dados relacionais.
+
+---
+
+## 🚀 Areas of Expertise
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=jardelbelisario84&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
+![Frontend Development](https://img.shields.io/badge/Frontend_Development-2563EB?style=for-the-badge)
+![Backend Development](https://img.shields.io/badge/Backend_Development-059669?style=for-the-badge)
+![Full Stack Development](https://img.shields.io/badge/Full_Stack_Development-7C3AED?style=for-the-badge)
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-0369A1?style=for-the-badge)
+![System Integration](https://img.shields.io/badge/System_Integration-475569?style=for-the-badge)
+![Web Applications](https://img.shields.io/badge/Web_Applications-0891B2?style=for-the-badge)
+![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-4338CA?style=for-the-badge)
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jardelbelisario84&layout=compact&langs_count=8&theme=github_dark&hide_border=true"/>
+</div>
+
+---
+
+## 🎓 Education & Training
+
+### Bacharelado em Ciência da Computação
+
+**Instituto Federal do Maranhão — IFMA**
+
+2016
+
+### Inteligência Artificial para Desenvolvedores
+
+**Rodrigo Branas e Pedro Nauck**
+
+Aplicação prática de Inteligência Artificial no desenvolvimento de software, automação, engenharia de prompts e integração com modelos de linguagem.
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jardelbelisario84&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jardelbelisario84&layout=compact&langs_count=8&theme=github_dark&hide_border=true"/>
 
 </div>
 
 <div align="center">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=jardelbelisario84&theme=github-dark-blue&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=jardelbelisario84&theme=github-dark-blue&hide_border=true"/>
 
 </div>
 
@@ -246,35 +205,27 @@ Treinamento com Rodrigo Branas e Pedro Nauck, voltado à aplicação prática de
 
 </div>
 
+> Grande parte da minha atuação profissional ocorre em repositórios corporativos privados e plataformas como Azure DevOps. Por isso, as contribuições públicas do GitHub representam apenas uma parte da minha experiência profissional.
+
 ---
 
-## 🌎 Idiomas
+## 🌎 Languages
 
 - 🇧🇷 Português — Nativo
-- 🇺🇸 Inglês — Técnico, leitura e escrita de documentação
+- 🇺🇸 Inglês — Técnico
 
 ---
 
-## 📫 Vamos nos conectar?
+## 📫 Let's Connect
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/jardel-belisario">
-  <img src="https://img.shields.io/badge/LinkedIn-Jardel_Belisário-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jardel_Belisário-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jardel-belisario)
 
-<a href="mailto:comput.jardel2@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+[![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:comput.jardel2@gmail.com)
 
-<a href="https://github.com/jardelbelisario84">
-  <img src="https://img.shields.io/badge/GitHub-Portfólio-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Tecnologia, aprendizado contínuo e desenvolvimento de soluções.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=120&section=footer"/>
+[![GitHub](https://img.shields.io/badge/GitHub-jardelbelisario84-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jardelbelisario84)
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:2563EB&height=120&section=footer"/>
